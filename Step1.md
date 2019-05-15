@@ -1,4 +1,7 @@
-1.
+1. Install all needed staff 
+https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu
+
+2.
 
 `pragma solidity >=0.4.0 <0.7.0;`
 
